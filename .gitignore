@@ -1,0 +1,47 @@
+# dependencies
+node_modules/
+
+# production build
+build/
+
+# misc
+.DS_Store
+Thumbs.db
+
+# local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# cache
+.eslintcache
+*.log
+
+# coverage
+coverage/
+
+# OS / temp
+*.tmp
+*.temp
+
+# optional: lockfiles (оставь только один)
+# yarn.lock
+# pnpm-lock.yaml
+
+# CRA service worker / cache (обычно не нужно, но пусть будет)
+.cache/
