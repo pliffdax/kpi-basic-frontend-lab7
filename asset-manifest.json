@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kpi-basic-frontend-lab7/static/css/main.2224a6b7.css",
+    "main.js": "/kpi-basic-frontend-lab7/static/js/main.befe0c6b.js",
+    "index.html": "/kpi-basic-frontend-lab7/index.html",
+    "main.2224a6b7.css.map": "/kpi-basic-frontend-lab7/static/css/main.2224a6b7.css.map",
+    "main.befe0c6b.js.map": "/kpi-basic-frontend-lab7/static/js/main.befe0c6b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2224a6b7.css",
+    "static/js/main.befe0c6b.js"
+  ]
+}
